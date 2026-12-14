@@ -19,7 +19,7 @@ AgilePM v3 Practitioner with 5 years at Global Blue (part of Shift4), a regulate
 - Ran a 25-country account governance review cycle, every review on schedule: timeline, decision packs, risk escalation to accountable owners.
 - Delivered a 671-store multi-country account update inside a fixed system release window, coordinating ~22 country teams.
 - Keeps the ~600-account international master list accurate for account managers in ~40 countries.
-- Automated a monthly 350,000-row report build from hours to minutes; documented the seven-source data chain.
+- Automated a monthly 300,000+ row report build from hours to minutes; documented the seven-source data chain.
 - Fixed a five-month invoice reporting failure for a major retail client across three systems and four system owners.
 - Built 50+ commercial pricing models across 40 brands, linked to Salesforce opportunities.
 - Designed a work-management system for the role with Claude Code, Python and Excel: one task list, sign-off rules, audit log.
@@ -27,6 +27,11 @@ AgilePM v3 Practitioner with 5 years at Global Blue (part of Shift4), a regulate
 - Runs ~1,000 client report subscriptions to a fixed monthly cut-off with no missed deadlines.
 - Produces monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team.
 - Got account managers onto new Salesforce reporting by fixing their problems one by one (adoption).
+- Found that 44% of the Compass KPI values in the master (Unified) file were stale; rebuilt and tied out 2,949 rows x 77 columns before leadership used it.
+- Builds and runs the Unified File: Power Query model combining MicroStrategy sales data, account mappings and Compass data into one monthly master for every International Account Review.
+- Documented the IA new-accounts process and presented it (walkthrough workbook) to the DBO/MDM team, who are using it to redesign the process.
+- Covered the IA project manager role for 6 weeks during a system migration; closed all 6 handover items (incl. Compass extract fixed to all 39 countries, 1,709 rows).
+- Chased 8 non-responding countries to complete the 22-country store mass update inside the release window.
 
 **International Sales Support Manager**, Global Blue, London (hybrid), Jul 2024 – Apr 2026
 - Interim account manager for six months for three global brands (Dyson, Fred Perry, UGG).

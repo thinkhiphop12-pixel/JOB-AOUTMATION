@@ -20,7 +20,7 @@ I am an APMG AgilePM v3 Practitioner with five years at Global Blue (part of Shi
 
 **Managing competing priorities, interdependencies and delivery risk.** I delivered a 671-store, multi-country account update inside a fixed system release window, coordinating around 22 country teams. I validated store-to-account mappings to a fixed deadline for a company-wide remapping project and led the clean-up. I run around 1,000 client report subscriptions to a fixed monthly cut-off with no missed deadlines. Fixed deadlines and many dependencies are normal for me.
 
-**Reporting and management information for senior decision-making.** I produce the monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team. I built issue-ratio and eligibility monitoring reports that are used in every monthly business review, and I automated a monthly 350,000-row report build from hours to minutes, documenting the seven-source data chain behind it so it can be trusted and maintained.
+**Reporting and management information for senior decision-making.** I produce the monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team. I built issue-ratio and eligibility monitoring reports that are used in every monthly business review, and I automated a monthly 300,000+ row report build from hours to minutes, documenting the seven-source data chain behind it so it can be trusted and maintained.
 
 **Stakeholder engagement and influence.** I work with stakeholders in about 40 countries, from country teams to executives. When account managers were slow to adopt new Salesforce reporting, I went to them one by one, fixed what was stopping them, and got them onto it. I was also interim account manager for six months for three global brands (Dyson, Fred Perry and UGG).
 
@@ -30,7 +30,7 @@ Leading the Estates PMO would let me apply this to work that matters for public 
 
 ### If they ask for behaviour examples (about 250 words each, STAR)
 - **Delivering at Pace:** the 671-store update inside a fixed release window (22 country teams; delivered on time).
-- **Managing a Quality Service / Changing and Improving:** the 350,000-row report automated from hours to minutes, with the data chain documented.
+- **Managing a Quality Service / Changing and Improving:** the 300,000+ row report automated from hours to minutes, with the data chain documented.
 - **Communicating and Influencing:** Salesforce reporting adoption won one account manager at a time.
 - **Working Together:** France e-invoicing, 100+ merchants and a shared risk log with local account managers.
 - **Making Effective Decisions:** the five-month invoice reporting failure fixed across three systems and four owners.
@@ -54,7 +54,7 @@ I build with AI every day, and I care most about whether people actually use wha
 
 **Turning user problems into product improvements.** When account managers were not using our new Salesforce reporting, I did not send another reminder. I sat with them one by one, found what was stopping each of them, fixed it, and got them onto it. I wrote the client onboarding playbook and country checklists after seeing where onboarding kept breaking; two global account teams adopted them as standard and they have since been extended to new markets such as Peru. I built issue-ratio and eligibility monitoring reports that are now used in every monthly business review.
 
-**Using data to decide and to measure success.** I automated a monthly 350,000-row report build from hours to minutes and documented the seven-source data chain behind it. I fixed a five-month invoice reporting failure that cut across three systems and four system owners by working out where the data broke, not just where the symptom showed.
+**Using data to decide and to measure success.** I automated a monthly 300,000+ row report build from hours to minutes and documented the seven-source data chain behind it. I fixed a five-month invoice reporting failure that cut across three systems and four system owners by working out where the data broke, not just where the symptom showed.
 
 **Discovery and delivery at the same time.** My delivery work runs to fixed legal deadlines. For Japan's 2026 VAT reform I prepared 38 international brands, managed from 10 countries, with new contracts agreed before the deadline. For France's e-invoicing mandate I tracked the readiness of more than 100 merchants and ran the risk log. While delivering, I keep asking what users need next. That is how the onboarding playbook and the report automation started.
 

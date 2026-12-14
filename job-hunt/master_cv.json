@@ -25,7 +25,7 @@
     "governance-25": "Ran a 25-country account governance review cycle with every review held on schedule: set the timeline, prepared decision packs and escalated risks to accountable owners.",
     "stores-671": "Delivered a 671-store, multi-country account update inside a fixed system release window, collecting files from ~22 country teams, sequencing the load and chasing late responses.",
     "master-600": "Keep the ~600-account international master list accurate for account managers in ~40 countries.",
-    "report-350k": "Cut a monthly 350,000-row report build from hours to minutes by automating it, and documented the seven-source data chain.",
+    "report-350k": "Cut a monthly 300,000+ row report build from hours to minutes by automating it, and documented the seven-source data chain.",
     "invoice-fix": "Fixed a five-month invoice reporting failure for a major retail client by tracing the fault across three systems and coordinating the fix with four system owners.",
     "pricing-50": "Built 50+ commercial pricing models across 40 brands, linked to Salesforce opportunities.",
     "claude-system": "Designed a work-management system for the role with Claude Code, Python and Excel: one task list, sign-off rules for every outgoing message or system change, and an audit log.",
@@ -33,7 +33,10 @@
     "subs-1000": "Run ~1,000 client report subscriptions to a fixed monthly cut-off with no missed deadlines.",
     "mbr-exec": "Produce monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team.",
     "adoption": "Got account managers onto new Salesforce reporting by fixing their problems one by one.",
-    "unified-file": "Build and run the Unified File: a Power Query model combining MicroStrategy sales data, account mappings and Compass commercial data into one monthly master, used in every International Account Review."
+    "unified-file": "Build and run the Unified File: a Power Query model combining MicroStrategy sales data, account mappings and Compass commercial data into one monthly master, used in every International Account Review.",
+    "stale-data": "Found that 44% of the Compass KPI values in the master file were old figures that had never been cleared; rebuilt the file and tied it out (2,949 rows x 77 columns) before leadership used it.",
+    "dbo-process": "Wrote down the International Account new-accounts process, which only existed in people's heads, and presented it with a walkthrough workbook to the DBO/MDM team, who are using it as input to redesign the process.",
+    "pm-cover": "Covered the International Accounts project manager role for 6 weeks during a system migration and closed all 6 handover items, including a Compass extract fix taking it to all 39 countries (1,709 rows)."
    }
   },
   {
