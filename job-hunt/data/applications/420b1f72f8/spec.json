@@ -1,0 +1,49 @@
+{
+ "variant": "project-delivery",
+ "summary": "AgilePM\u00ae Practitioner who runs governance, performance reporting and change across a regulated, multi-country payments business (Global Blue, part of Shift4). Five years' experience, promoted three times in four years. Turns complex data into clear decisions for senior leaders, and gets people to adopt new ways of working.",
+ "skills": [
+  "Governance",
+  "Performance reporting",
+  "Project delivery",
+  "RAID and dependencies",
+  "Stakeholders in ~40 countries",
+  "Adoption and change",
+  "Training and enablement",
+  "AgilePM",
+  "Power Query",
+  "MicroStrategy",
+  "Salesforce",
+  "Excel (macros)",
+  "Power Automate",
+  "Claude and Claude Code"
+ ],
+ "bullets": {
+  "gb-dapm": [
+   "governance-25",
+   "unified-file",
+   "report-350k",
+   "japan-vat",
+   "stores-671",
+   "mbr-exec",
+   "adoption",
+   "invoice-fix"
+  ],
+  "gb-ssm": [
+   "mass-updates",
+   "monitoring",
+   "playbook",
+   "interim-am"
+  ],
+  "gb-ss": [
+   "ss-summary"
+  ]
+ },
+ "cover_letter": [
+  "I am applying for the Business Change Project Manager role in Warship Support at BAE Systems. The role asks for someone who can run governance, own performance reporting and drive change across many stakeholders who do not report to them. That is what I do every day at Global Blue (part of Shift4), a regulated, multi-country payments business, where I have been promoted three times in four years.",
+  "Governance and compliance are the core of my current role. I run a 25-country governance review cycle with every review held on schedule: I set the timeline, prepare the decision packs and escalate risks to accountable owners. I delivered a 671-store, multi-country update inside a fixed system release window by coordinating around 22 country teams, and I prepared 38 international brands from 10 countries for Japan's 2026 VAT reform, with new contracts agreed before the legal deadline.",
+  "Performance reporting and data analysis are where I add the most value. I build and run the Unified File, a Power Query model that combines sales data, account mappings and commercial data into one monthly master used in every International Account Review. I automated a 350,000-row monthly report from hours to minutes, and I produce monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team.",
+  "I am used to winning agreement from people with different priorities. When account managers resisted new Salesforce reporting, I worked through each person's concerns until they adopted it, and I agree changes with country teams, sales leaders and system owners across around 40 countries. I would bring the same patient, evidence-led approach to working with Trade Union representatives, operational managers and employee working groups.",
+  "I hold the AgilePM\u00ae v3 Practitioner certificate and an MA from the University of Sheffield, and I live in Southampton, close to Portsmouth. I would welcome the chance to discuss how I could help maximise the value of the annualised hours scheme."
+ ],
+ "answers": {}
+}

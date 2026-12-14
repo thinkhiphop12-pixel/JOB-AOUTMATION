@@ -1,0 +1,23 @@
+{
+ "job_id": "420b1f72f8",
+ "title": "Business Change Project Manager",
+ "company": "BAE Systems",
+ "url": "https://to.indeed.com/aallxz2vh284",
+ "tier": "A",
+ "status": "ready_for_review",
+ "validation_errors": [],
+ "pages": {
+  "cv.pdf": 1,
+  "cover_letter.pdf": 1
+ },
+ "history": [
+  {
+   "status": "draft",
+   "at": "2026-12-14T18:24:03"
+  },
+  {
+   "status": "ready_for_review",
+   "at": "2026-12-14T18:24:22"
+  }
+ ]
+}
