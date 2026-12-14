@@ -1,0 +1,20 @@
+{
+ "run_started": "2026-12-14T18:23:47Z",
+ "run_finished": "2026-12-14T18:23:47Z",
+ "since": "2026-12-11",
+ "sources": [
+  {
+   "name": "Indeed (manual)",
+   "kind": "Manual",
+   "status": "ok",
+   "requests": 0,
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "errors": [],
+   "note": ""
+  }
+ ],
+ "all_live_sources_failed": false,
+ "new_jobs": 1,
+ "candidates_seen": 1
+}

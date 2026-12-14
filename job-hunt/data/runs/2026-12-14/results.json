@@ -1,0 +1,56 @@
+[
+ {
+  "source": "Indeed (manual)",
+  "source_kind": "Manual",
+  "company": "BAE Systems",
+  "title": "Business Change Project Manager",
+  "location": "Portsmouth",
+  "salary_min": 67100,
+  "salary_max": 67100,
+  "posted": "2026-12-14",
+  "url": "https://to.indeed.com/aallxz2vh284",
+  "apply_url": "https://to.indeed.com/aallxz2vh284",
+  "description": "Business Change Project Manager, BAE Systems, Portsmouth (HM Naval Base), hybrid. Salary up to \u00a367,100. Reporting to the Operations Performance Manager, lead the governance, optimisation and continuous improvement of a large-scale flexible working framework (annualised hours scheme) supporting manufacturing operations: workforce planning, stakeholder engagement, performance analysis, change management. Work with senior business leaders, Trade Union representatives, operational managers and employee working groups; drive scheme compliance, oversee performance reporting, facilitate governance forums, identify efficiency improvements. Core duties: advanced project reporting and scheduling; full project lifecycle and benefits; risk management and problem solving; predictive or agile PM methods; plans incl. quality, risk and communications; consolidate expertise from third parties. Essential: extensive project management knowledge incl. data analysis and performance reporting; problem solving, communication and diplomacy; negotiation and stakeholder management incl. Trade Unions and senior leadership; operational performance management and reporting through governance and compliance management. Baseline Personnel Security Standard minimum. Closing 4 January 2027.\n",
+  "manual": true,
+  "needs_description": false,
+  "office_pattern": "maybe",
+  "office_note": "hybrid (days not stated)",
+  "salary_floor": 60000,
+  "ats_platform": "Indeed",
+  "requirements": [
+   "Core duties: advanced project reporting and scheduling; full project lifecycle and benefits; risk management and problem solving; predictive or agile PM methods; plans incl. quality, risk and communications; consolidate expertise from third parties."
+  ],
+  "key": "bae systems::business change project manager::portsmouth",
+  "job_id": "420b1f72f8",
+  "fit": {
+   "eligibility": "PASS",
+   "hard_gate_failures": [],
+   "core_fit": 96,
+   "ambition": 63,
+   "tier": "A",
+   "decision": "APPLY NOW",
+   "graded_by": "auto",
+   "matched": [
+    "Project delivery (level 4): JD mentions agile, governance, project manag",
+    "Regulatory change (level 4): JD mentions compliance",
+    "Stakeholder management (level 4): JD mentions senior leader, stakeholder",
+    "Data and reporting (level 3): JD mentions data analys, mi, reporting",
+    "Training and process (level 4): JD mentions change management"
+   ],
+   "learnable_gaps": [],
+   "hard_gaps": [],
+   "years_required": null,
+   "work_rights": "Not stated",
+   "cv_variant": "project-delivery",
+   "cover_letter_angle": "Lead with project delivery; show the payments/regulated-change record."
+  },
+  "priority": 142,
+  "public_sector": false,
+  "near_southampton": true,
+  "missing_fields": [],
+  "sources": [
+   "Indeed (manual)"
+  ],
+  "first_seen": "2026-12-14"
+ }
+]
