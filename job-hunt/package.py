@@ -119,6 +119,8 @@ def cv_html(cv, spec):
            f"<div class=contact>{e(c['phone'])} | {e(c['email'])} | {e(c['linkedin'])} | {e(c['location'])}</div>",
            f"<h2>Professional overview</h2><p>{e(spec['summary'])}</p><h2>Work experience</h2>"]
     for r in cv["roles"]:
+        if r.get("optional") and r["id"] not in spec.get("bullets", {}):
+            continue
         ids = spec.get("bullets", {}).get(r["id"], list(r["bullets"])[:3])
         out.append(f"<div class=role>{e(r['title'].upper())} | {e(r['company'])}, {e(r['location'])} <span class=meta>{e(r['dates'])}</span></div><ul>")
         out += [f"<li>{e(r['bullets'][b])}</li>" for b in ids]
@@ -161,6 +163,8 @@ def to_docx_cv(cv, spec, path):
     d.add_paragraph(spec["summary"])
     d.add_heading("Work experience", level=1)
     for r in cv["roles"]:
+        if r.get("optional") and r["id"] not in spec.get("bullets", {}):
+            continue
         p = d.add_paragraph()
         p.add_run(f"{r['title']} | {r['company']}, {r['location']}").bold = True
         p.add_run(f"   {r['dates']}")
