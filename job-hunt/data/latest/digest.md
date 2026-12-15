@@ -3,19 +3,19 @@
 **1 new roles · 1 worth applying to** (A 1 · B 0 · C 0 · watch 0 · skip 0)
 
 Top picks:
-1. **AI Governance Manager**, Allianz UK · £95k · Bournemouth / Guildford / London (hybrid · A 86/90 · https://careers.allianz.com/global/en/job/111090/AI-Governance-Manager
+1. **Senior Technical Program Manager**, Burns Sheehan · £90k · Hampshire (hybrid) · A 96/70 · https://www.linkedin.com/jobs/view/4496720408
 
 Source problems: none
 
 ## A: APPLY NOW (1)
 
-### A · APPLY NOW: AI Governance Manager, Allianz UK
-£95k · Bournemouth / Guildford / London (hybrid, 2 days) · 2 days in office · core fit 86 / ambition 90 (auto score)
-Work rights: Not stated · via manual (manual) · ATS: Company site
-Matched: Project delivery (level 4): JD mentions governance, roadmap; Regulatory change (level 4): JD mentions compliance, regulat; Stakeholder management (level 4): JD mentions influenc, senior leader, senior stakeholder; Customer / account management (level 3): JD mentions adoption
+### A · APPLY NOW: Senior Technical Program Manager, Burns Sheehan · NEAR SOUTHAMPTON
+£90k · Hampshire (hybrid) · hybrid (days not stated) · core fit 96 / ambition 70 (auto score)
+Work rights: Not stated · via manual (manual) · ATS: LinkedIn
+Matched: Project delivery (level 4): JD mentions delivery manag, dependenc, program manag; Stakeholder management (level 4): JD mentions influenc, senior leader; Data and reporting (level 3): JD mentions mi
 Learnable gaps: none found
 CV: project-delivery · Cover letter: Lead with project delivery; show the payments/regulated-change record.
-Apply: https://careers.allianz.com/global/en/job/111090/AI-Governance-Manager
+Apply: https://www.linkedin.com/jobs/view/4496720408
 
 ## Source health
 

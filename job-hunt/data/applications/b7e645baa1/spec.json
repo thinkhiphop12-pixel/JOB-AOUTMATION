@@ -1,0 +1,48 @@
+{
+ "variant": "project-delivery",
+ "summary": "Delivery and programme lead at Global Blue (part of Shift4, payments in ~40 countries), promoted three times in four years. Delivers regulatory and system change across countries and functions to fixed deadlines, and builds structure where none existed: playbooks, documented processes, governance cycles and reporting that give senior leadership a clear view of priorities, risks and dependencies. Technical enough to trace faults across systems and automate reporting, without being a developer. AgilePM\u00ae Practitioner.",
+ "skills": [
+  "Project delivery",
+  "RAID and dependencies",
+  "Governance",
+  "Adoption and change",
+  "Stakeholders in ~40 countries",
+  "Performance reporting",
+  "Playbooks",
+  "Training and enablement",
+  "Salesforce",
+  "Power Query",
+  "Power Automate",
+  "Python (basic)",
+  "Claude and Claude Code",
+  "AgilePM"
+ ],
+ "bullets": {
+  "gb-dapm": [
+   "japan-vat",
+   "stores-671",
+   "pm-cover",
+   "governance-25",
+   "dbo-process",
+   "invoice-fix",
+   "claude-system",
+   "mbr-exec",
+   "report-350k"
+  ],
+  "gb-ssm": [
+   "playbook",
+   "mass-updates",
+   "remapping"
+  ],
+  "gb-ss": [
+   "ss-summary"
+  ]
+ },
+ "cover_letter": [
+  "Dear Burns Sheehan team,",
+  "I am applying for the Senior Technical Program Manager role you are recruiting for: the first programme lead for a PE-backed consumer business in Hampshire, reporting to the CTO. The brief asks for someone who brings structure where processes are not yet established and connects technology with the rest of the business. That is the work I have done at Global Blue (part of Shift4), where I have been promoted three times in four years.",
+  "I deliver change that cuts across systems, countries and functions. I prepared 38 international brands for the Japan VAT reform before the legal deadline by setting scope, milestones and dependencies with sales and the Japan office. I delivered a 671-store account update inside a fixed system release window, sequencing files from ~22 country teams. When I covered the project manager role for 6 weeks during a system migration, I closed all 6 handover items.",
+  "Much of my work has been building structure that did not exist. I wrote the client onboarding playbook now used as standard by two global account teams, documented a new-accounts process that only existed in people's heads, and brought account mass updates in-house across 26 countries with clear roles and guidelines. I also run a 25-country governance review cycle and produce monthly business reviews for senior leadership, including the Shift4 executive team, so I am used to giving leaders a clear view of priorities, risks and trade-offs, and to challenging constructively when the data says something different.",
+  "I am not a developer, but I am technical enough to follow systems and dependencies: I trace faults across systems, build Power Query models and reporting automation, and designed my own work-management system with Claude Code and Python. I am an AgilePM\u00ae Practitioner and live in Southampton, so a Hampshire hybrid role suits me well. I would welcome a conversation."
+ ]
+}
