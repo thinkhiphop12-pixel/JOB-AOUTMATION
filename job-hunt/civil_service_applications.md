@@ -10,7 +10,40 @@ Only facts from your CV are used. Before you paste, check each box's word limit 
 **Essential qualification:** tick or name **APMG AgilePM v3 Practitioner (2026)**. It's the first one their list names.
 **Vetting:** NCA roles need security vetting. You're eligible; it takes a few months after an offer.
 
-### Personal statement (about 640 words)
+### USE THESE: the NCA form asks for three 250-word examples (not a personal statement)
+Apply on the NCA portal (hrhub.tal.net, ref 1388). Location preferences (up to 3): **Solent**, then London, then Slough.
+
+**1. Senior project or programme management (lead criterion, sifted first) — 243 words**
+
+Situation: In 2026 two regulatory changes hit Global Blue's international accounts at once. Japan's VAT reform required new contracts for 38 international brands, managed from 10 countries, before a fixed legal deadline, while France's mandatory e-invoicing required more than 100 merchants to be ready ahead of go-live.
+
+Task: As International Data Analyst and Project Manager, and an APMG AgilePM Practitioner, I was responsible for planning and delivering both programmes alongside business-as-usual governance.
+
+Action: For Japan, I set the scope, then planned milestones back from the legal deadline and mapped dependencies with the sales teams and the Japan office, so every brand had a clear owner and next step. For France, I tracked each merchant's readiness and ran the risk log with local account managers, keeping Salesforce and the shared tracker current so leaders saw one version of the truth. I used my 25-country governance review cycle to keep control: I set the timeline, prepared decision packs and escalated risks to accountable owners early rather than letting them slip. When the International Accounts project manager was absent for six weeks during a system migration, I covered the role and closed all six handover items.
+
+Result: New Japan contracts were agreed before the legal deadline, France readiness was tracked through to go-live, and every governance review was held on schedule. I would bring the same approach to the Estates PMO: one plan, clear owners, consistent controls and early escalation across a portfolio of interdependent projects.
+
+**2. Partnership and stakeholder management — 249 words**
+
+Situation: A major retail client's invoice reporting had been failing for five months. The fault ran across three systems owned by four different teams, and the client relationship was under strain.
+
+Task: I needed to find the real cause and get four owners, with different priorities, to agree and deliver one fix.
+
+Action: I traced the data from source to report to find where it actually broke, rather than where the symptom showed. I then brought the system owners together with the evidence, agreed who would change what and in what order, and kept the client informed with clear updates. I used the same approach as interim account manager for six months for three global brands (Dyson, Fred Perry and UGG), and when presenting insights to clients including lululemon, Leica and JD: understand what each partner needs, bring evidence, and agree clear next steps. Internally, I delivered a 671-store multi-country update inside a fixed system release window by coordinating about 22 country teams, and when account managers were slow to adopt new Salesforce reporting, I worked through their problems one by one until they used it.
+
+Result: The invoice reporting was fixed and the client received accurate reports again. Across about 40 countries I have built credibility with country teams, account managers, system owners, external clients and the Shift4 executive team. In the Estates PMO I would build the same trusted relationships with Estates Delivery, Finance, Digital, operational commands and external partners to resolve issues and keep delivery moving.
+
+**3. Written and verbal communication — 245 words**
+
+Situation: Senior leaders at Global Blue and Shift4 rely on monthly reporting to make decisions across around 40 countries, so the information has to be accurate, concise and easy to act on.
+
+Task: I am responsible for producing monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team, and for the data that feeds them.
+
+Action: I built and run the Unified File, a Power Query model that combines sales, account and commercial data into one monthly master used in every International Account Review. When checking it, I found that 44% of one system's KPI values were old figures that had never been cleared. I rebuilt the file, tied it out (2,949 rows by 77 columns) and explained the issue to leadership before they used the data. I automated a 300,000+ row monthly report from hours to minutes and documented its seven-source data chain so others can trust and maintain it. I also write for action: a key new-accounts process existed only in people's heads, so I wrote it down and presented it with a walkthrough workbook to the data management team, and I wrote the client onboarding playbook and country checklists.
+
+Result: Leadership decisions are based on corrected, reconciled data. The data management team is using my process write-up to redesign the process, and two global account teams adopted my playbook as standard. I would bring the same clear, evidence-based reporting and decision papers to the NCA's senior boards.
+
+### Older long version (only if a form asks for a personal statement)
 
 I am an APMG AgilePM v3 Practitioner with five years at Global Blue (part of Shift4), a regulated, multi-country payments business, where I have been promoted three times in four years. My work is programme control: keeping many interdependent pieces of work on one plan, running governance that senior leaders rely on, and making sure risks reach the right owner early. I would bring that discipline to the NCA's Location Strategy and estates transformation portfolio.
 

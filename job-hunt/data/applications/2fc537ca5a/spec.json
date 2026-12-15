@@ -1,0 +1,50 @@
+{
+ "variant": "analyst",
+ "summary": "AgilePM\u00ae Practitioner and data-driven delivery lead with 5 years in a regulated, multi-country payments business (Global Blue, part of Shift4), promoted three times in four years. Turns user and customer problems into improvements people actually adopt, uses KPIs and reporting to decide what to prioritise, and works with stakeholders in ~40 countries, from country teams to the Shift4 executive team.",
+ "skills": [
+  "Performance reporting",
+  "Adoption and change",
+  "Stakeholders in ~40 countries",
+  "Customer onboarding",
+  "Account management",
+  "Training and enablement",
+  "Playbooks",
+  "Project delivery",
+  "Salesforce",
+  "Power Query",
+  "Excel (macros)",
+  "Power Automate",
+  "Claude and Claude Code",
+  "AgilePM"
+ ],
+ "bullets": {
+  "gb-dapm": [
+   "unified-file",
+   "stale-data",
+   "japan-vat",
+   "france-einv",
+   "adoption",
+   "report-350k",
+   "mbr-exec",
+   "claude-system",
+   "dbo-process"
+  ],
+  "gb-ssm": [
+   "monitoring",
+   "playbook",
+   "interim-am",
+   "mass-updates"
+  ],
+  "gb-ss": [
+   "ss-summary"
+  ]
+ },
+ "cover_letter": [
+  "I am applying for the Product Manager role in the Built & Natural Environment Portfolio at Ordnance Survey. The role asks for someone who understands customer needs, makes data-driven decisions and gets people across the business behind a roadmap. That is the core of my work at Global Blue, part of Shift4, a regulated payments business operating in about 40 countries, where I have been promoted three times in four years.",
+  "I build data products that people rely on. I built and run the Unified File, a Power Query model combining sales, account and commercial data into one monthly master used in every International Account Review, and when I found that 44% of one system's KPI values were out of date I rebuilt and tied out the file before leadership used it. I built issue-ratio and eligibility monitoring reports in Salesforce that are now used in every monthly business review.",
+  "I turn user feedback into improvements that get adopted. When account managers were not using new Salesforce reporting, I fixed their problems one by one until they did. I wrote the client onboarding playbook and country checklists after seeing where onboarding kept breaking, and two global account teams adopted them as standard. I also prioritise and deliver to hard deadlines: 38 international brands across 10 countries for Japan's 2026 VAT reform, with new contracts agreed before the legal deadline.",
+  "I communicate performance and decisions to senior audiences every month through business reviews and Town Hall packs for the Shift4 executive team, and I was interim account manager for three global brands. I live in Southampton and would welcome working from the HQ half the week. I would bring the same customer focus and evidence-based decision-making to Ordnance Survey's products.",
+  "I would welcome the chance to discuss the role."
+ ],
+ "answers": {}
+}

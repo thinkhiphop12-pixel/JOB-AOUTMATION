@@ -1,41 +1,41 @@
 [
  {
-  "source": "Indeed (manual)",
+  "source": "manual (manual)",
   "source_kind": "Manual",
-  "company": "BAE Systems",
-  "title": "Business Change Project Manager",
-  "location": "Portsmouth",
-  "salary_min": 67100,
-  "salary_max": 67100,
-  "posted": "2026-12-14",
-  "url": "https://to.indeed.com/aallxz2vh284",
-  "apply_url": "https://to.indeed.com/aallxz2vh284",
-  "description": "Business Change Project Manager, BAE Systems, Portsmouth (HM Naval Base), hybrid. Salary up to \u00a367,100. Reporting to the Operations Performance Manager, lead the governance, optimisation and continuous improvement of a large-scale flexible working framework (annualised hours scheme) supporting manufacturing operations: workforce planning, stakeholder engagement, performance analysis, change management. Work with senior business leaders, Trade Union representatives, operational managers and employee working groups; drive scheme compliance, oversee performance reporting, facilitate governance forums, identify efficiency improvements. Core duties: advanced project reporting and scheduling; full project lifecycle and benefits; risk management and problem solving; predictive or agile PM methods; plans incl. quality, risk and communications; consolidate expertise from third parties. Essential: extensive project management knowledge incl. data analysis and performance reporting; problem solving, communication and diplomacy; negotiation and stakeholder management incl. Trade Unions and senior leadership; operational performance management and reporting through governance and compliance management. Baseline Personnel Security Standard minimum. Closing 4 January 2027.\n",
+  "company": "Ordnance Survey",
+  "title": "Product Manager (Built & Natural Environment)",
+  "location": "Southampton (hybrid)",
+  "salary_min": 57148,
+  "salary_max": 66674,
+  "posted": "2026-12-15",
+  "url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Product-Manager_JR003121",
+  "apply_url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Product-Manager_JR003121",
+  "description": "Product Manager (Built & Natural Environment Portfolio) - Ordnance Survey. Full time, permanent. \u00a357,148 \u2013 \u00a366,674. Hybrid, Southampton HQ, 50% in office. Closing 17 December 2026 23:59.\nTake ownership of multiple product lines within a portfolio, driving their success through understanding of customer needs, market opportunities and business objectives. Lead prioritisation and delivery of the product roadmap, balancing market demand, technical feasibility and affordability.\nDevelop product strategies based on customer insight. Create outcome-based product roadmaps. Act as subject matter expert. Review product performance using scorecards, KPIs and customer outcomes to inform evidence-based roadmap decisions. Provide product leadership in cross-functional delivery teams. Plan and manage user engagement and research. Engage with users, customers, OS Partners and external stakeholders, translating feedback into product improvements. Communicate product strategy, performance and roadmap decisions to senior stakeholders and external audiences. Build relationships with operational and customer-facing teams to support go to market activity.\nProven product professional; data driven decisions; balance commercial, technical and customer needs; work at pace; continuous learning.\nDesirable: knowledge of location data products. Tools: Aha!, QGIS, ArcGIS, PowerBI, Co-Pilot.\nSkills: End Users, External Partners, Long Term Planning, Product Development, Product Management, Product Requirements, Product Roadmapping, User Feedback.\n",
   "manual": true,
   "needs_description": false,
   "office_pattern": "maybe",
   "office_note": "hybrid (days not stated)",
   "salary_floor": 60000,
-  "ats_platform": "Indeed",
+  "ats_platform": "Workday",
   "requirements": [
-   "Core duties: advanced project reporting and scheduling; full project lifecycle and benefits; risk management and problem solving; predictive or agile PM methods; plans incl. quality, risk and communications; consolidate expertise from third parties."
+   "Take ownership of multiple product lines within a portfolio, driving their success through understanding of customer needs, market opportunities and business objectives.",
+   "Desirable: knowledge of location data products.",
+   "Skills: End Users, External Partners, Long Term Planning, Product Development, Product Management, Product Requirements, Product Roadmapping, User Feedback."
   ],
-  "key": "bae systems::business change project manager::portsmouth",
-  "job_id": "420b1f72f8",
+  "key": "ordnance survey::product manager built natural environment::southampton",
+  "job_id": "2fc537ca5a",
   "fit": {
    "eligibility": "PASS",
    "hard_gate_failures": [],
-   "core_fit": 96,
-   "ambition": 63,
-   "tier": "A",
-   "decision": "APPLY NOW",
+   "core_fit": 75,
+   "ambition": 68,
+   "tier": "B",
+   "decision": "APPLY - STRONG",
    "graded_by": "auto",
    "matched": [
-    "Project delivery (level 4): JD mentions agile, governance, project manag",
-    "Regulatory change (level 4): JD mentions compliance",
-    "Stakeholder management (level 4): JD mentions senior leader, stakeholder",
-    "Data and reporting (level 3): JD mentions data analys, mi, reporting",
-    "Training and process (level 4): JD mentions change management"
+    "Project delivery (level 4): JD mentions roadmap",
+    "Stakeholder management (level 4): JD mentions cross-functional, senior stakeholder, stakeholder",
+    "Data and reporting (level 3): JD mentions insight, kpi"
    ],
    "learnable_gaps": [],
    "hard_gaps": [],
@@ -44,13 +44,13 @@
    "cv_variant": "project-delivery",
    "cover_letter_angle": "Lead with project delivery; show the payments/regulated-change record."
   },
-  "priority": 142,
-  "public_sector": false,
+  "priority": 134,
+  "public_sector": true,
   "near_southampton": true,
   "missing_fields": [],
   "sources": [
-   "Indeed (manual)"
+   "manual (manual)"
   ],
-  "first_seen": "2026-12-14"
+  "first_seen": "2026-12-15"
  }
 ]
