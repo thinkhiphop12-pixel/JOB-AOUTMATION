@@ -1,20 +1,20 @@
 {
- "variant": "analyst",
- "summary": "AgilePM\u00ae Practitioner with 5 years in a regulated, multi-country payments business (Global Blue, part of Shift4), promoted three times in four years. Designs and runs governance that senior leaders rely on: review cycles, decision packs, risk escalation and data controls. Builds with AI every day under clear controls, with human sign-off rules and an audit log for every output, and drives adoption of new tools and standards across ~40 countries.",
+ "variant": "governance",
+ "summary": "Governance and data-controls lead in a regulated financial services business (Global Blue, part of Shift4, payments in ~40 countries), promoted three times in four years. Designs and runs governance frameworks, standards and controls: review cycles, decision packs, risk escalation and assurance reporting to senior leadership. Practises responsible AI use daily, with human sign-off and an audit log on every AI output, and drives adoption of new standards through playbooks, training and awareness. AgilePM\u00ae Practitioner.",
  "skills": [
   "Governance",
+  "Responsible AI use",
+  "Data quality controls",
+  "Risk escalation",
   "Regulatory change",
-  "RAID and dependencies",
   "Performance reporting",
   "Adoption and change",
   "Training and enablement",
   "Playbooks",
   "Stakeholders in ~40 countries",
   "Claude and Claude Code",
-  "Python (basic)",
   "Power Query",
   "Salesforce",
-  "Power Automate",
   "AgilePM"
  ],
  "bullets": {

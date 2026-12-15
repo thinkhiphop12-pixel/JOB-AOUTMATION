@@ -10,7 +10,8 @@
  "headlines": {
   "project-delivery": "Project & Delivery Manager | AgilePM® Practitioner",
   "customer-success": "Customer Success & Account Manager | Payments and SaaS adoption",
-  "analyst": "Data Analyst & Project Manager | Reporting, automation and Salesforce"
+  "analyst": "Data Analyst & Project Manager | Reporting, automation and Salesforce",
+  "governance": "Governance, Data Controls & AI Adoption | AgilePM® Practitioner"
  },
  "roles": [
   {
@@ -91,7 +92,10 @@
   "Claude and Claude Code",
   "AgilePM",
   "Performance reporting",
-  "Power Query"
+  "Power Query",
+  "Responsible AI use",
+  "Data quality controls",
+  "Risk escalation"
  ],
  "not_claimable": [
   "SQL",
