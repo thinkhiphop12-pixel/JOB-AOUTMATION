@@ -3,20 +3,19 @@
 **1 new roles · 1 worth applying to** (A 1 · B 0 · C 0 · watch 0 · skip 0)
 
 Top picks:
-1. **CDO Strategic Execution Technical Program Manager**, JPMorgan Chase · not stated · Bournemouth · A 90/70 · https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792565
+1. **AI Governance Manager**, Allianz UK · £95k · Bournemouth / Guildford / London (hybrid · A 86/90 · https://careers.allianz.com/global/en/job/111090/AI-Governance-Manager
 
 Source problems: none
 
 ## A: APPLY NOW (1)
 
-### A · APPLY NOW: CDO Strategic Execution Technical Program Manager, JPMorgan Chase · NEAR SOUTHAMPTON
-not stated · Bournemouth · office pattern not stated · core fit 90 / ambition 70 (auto score)
+### A · APPLY NOW: AI Governance Manager, Allianz UK
+£95k · Bournemouth / Guildford / London (hybrid, 2 days) · 2 days in office · core fit 86 / ambition 90 (auto score)
 Work rights: Not stated · via manual (manual) · ATS: Company site
-Matched: Project delivery (level 4): JD mentions agile, governance, program manag; Regulatory change (level 4): JD mentions compliance, regulat; Stakeholder management (level 4): JD mentions cross-functional, stakeholder; Data and reporting (level 3): JD mentions excel, metrics, mi
-Learnable gaps: Jira / Confluence
-CV: project-delivery · Cover letter: Lead with project delivery; say you are building Jira / Confluence.
-Missing: salary
-Apply: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792565
+Matched: Project delivery (level 4): JD mentions governance, roadmap; Regulatory change (level 4): JD mentions compliance, regulat; Stakeholder management (level 4): JD mentions influenc, senior leader, senior stakeholder; Customer / account management (level 3): JD mentions adoption
+Learnable gaps: none found
+CV: project-delivery · Cover letter: Lead with project delivery; show the payments/regulated-change record.
+Apply: https://careers.allianz.com/global/en/job/111090/AI-Governance-Manager
 
 ## Source health
 

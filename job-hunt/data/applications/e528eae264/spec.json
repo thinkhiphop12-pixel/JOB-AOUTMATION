@@ -1,0 +1,49 @@
+{
+ "variant": "analyst",
+ "summary": "AgilePM\u00ae Practitioner with 5 years in a regulated, multi-country payments business (Global Blue, part of Shift4), promoted three times in four years. Designs and runs governance that senior leaders rely on: review cycles, decision packs, risk escalation and data controls. Builds with AI every day under clear controls, with human sign-off rules and an audit log for every output, and drives adoption of new tools and standards across ~40 countries.",
+ "skills": [
+  "Governance",
+  "Regulatory change",
+  "RAID and dependencies",
+  "Performance reporting",
+  "Adoption and change",
+  "Training and enablement",
+  "Playbooks",
+  "Stakeholders in ~40 countries",
+  "Claude and Claude Code",
+  "Python (basic)",
+  "Power Query",
+  "Salesforce",
+  "Power Automate",
+  "AgilePM"
+ ],
+ "bullets": {
+  "gb-dapm": [
+   "claude-system",
+   "governance-25",
+   "stale-data",
+   "adoption",
+   "report-350k",
+   "dbo-process",
+   "japan-vat",
+   "france-einv",
+   "mbr-exec"
+  ],
+  "gb-ssm": [
+   "playbook",
+   "monitoring",
+   "mass-updates"
+  ],
+  "gb-ss": [
+   "ss-summary"
+  ]
+ },
+ "cover_letter": [
+  "I am applying for the AI Governance Manager role at Allianz UK, based in Bournemouth. The role asks for someone who can make AI safe and useful at the same time: setting clear controls, reporting honestly to senior committees and getting people to adopt new standards. That is how I already work at Global Blue, part of Shift4, a regulated payments business operating in about 40 countries, where I have been promoted three times in four years.",
+  "I put governance controls around AI in practice. I designed a work-management system for my role with Claude Code, Python and Excel in which every outgoing message or system change needs sign-off, and every action is recorded in an audit log. Building it taught me where AI goes wrong: confident but incorrect outputs, unclear instructions and missing human checks. I design controls for those risks rather than around them.",
+  "I run governance that senior leaders rely on. I run a 25-country account governance review cycle with every review held on schedule, preparing decision packs and escalating risks to accountable owners. I care about data integrity: I found that 44% of one system's KPI values in our master file were out of date and rebuilt and tied out the file (2,949 rows x 77 columns) before leadership used it. I documented a seven-source data chain and a new-accounts process that existed only in people's heads, which the data management team is now using to redesign the process.",
+  "I make standards stick. I wrote the client onboarding playbook and country checklists, adopted as standard by two global account teams, and I got account managers onto new Salesforce reporting by fixing their problems one by one. I deliver regulatory change to fixed legal deadlines, including Japan's 2026 VAT reform and France's mandatory e-invoicing, and I produce monthly business reviews and Town Hall packs for senior leadership, including the Shift4 executive team.",
+  "I would welcome the chance to discuss how I could help Allianz UK build AI governance that enables innovation while protecting customers."
+ ],
+ "answers": {}
+}

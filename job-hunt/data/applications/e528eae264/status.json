@@ -1,0 +1,23 @@
+{
+ "job_id": "e528eae264",
+ "title": "AI Governance Manager",
+ "company": "Allianz UK",
+ "url": "https://careers.allianz.com/global/en/job/111090/AI-Governance-Manager",
+ "tier": "A",
+ "status": "ready_for_review",
+ "validation_errors": [],
+ "pages": {
+  "cv.pdf": 1,
+  "cover_letter.pdf": 1
+ },
+ "history": [
+  {
+   "status": "draft",
+   "at": "2026-12-15T14:47:54"
+  },
+  {
+   "status": "ready_for_review",
+   "at": "2026-12-15T14:47:59"
+  }
+ ]
+}
