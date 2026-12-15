@@ -4,7 +4,7 @@
  "company": "Ordnance Survey",
  "url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Product-Manager_JR003121",
  "tier": "B",
- "status": "ready_for_review",
+ "status": "applied",
  "validation_errors": [],
  "pages": {
   "cv.pdf": 1,
@@ -14,6 +14,10 @@
   {
    "status": "ready_for_review",
    "at": "2026-12-15T14:11:22"
+  },
+  {
+   "status": "applied",
+   "at": "2026-12-15T14:44:02"
   }
  ]
 }
