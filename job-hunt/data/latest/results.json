@@ -2,52 +2,57 @@
  {
   "source": "manual (manual)",
   "source_kind": "Manual",
-  "company": "Ordnance Survey",
-  "title": "Product Manager (Built & Natural Environment)",
-  "location": "Southampton (hybrid)",
-  "salary_min": 57148,
-  "salary_max": 66674,
+  "company": "JPMorgan Chase",
+  "title": "CDO Strategic Execution Technical Program Manager",
+  "location": "Bournemouth",
+  "salary_min": null,
+  "salary_max": null,
   "posted": "2026-12-15",
-  "url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Product-Manager_JR003121",
-  "apply_url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Product-Manager_JR003121",
-  "description": "Product Manager (Built & Natural Environment Portfolio) - Ordnance Survey. Full time, permanent. \u00a357,148 \u2013 \u00a366,674. Hybrid, Southampton HQ, 50% in office. Closing 17 December 2026 23:59.\nTake ownership of multiple product lines within a portfolio, driving their success through understanding of customer needs, market opportunities and business objectives. Lead prioritisation and delivery of the product roadmap, balancing market demand, technical feasibility and affordability.\nDevelop product strategies based on customer insight. Create outcome-based product roadmaps. Act as subject matter expert. Review product performance using scorecards, KPIs and customer outcomes to inform evidence-based roadmap decisions. Provide product leadership in cross-functional delivery teams. Plan and manage user engagement and research. Engage with users, customers, OS Partners and external stakeholders, translating feedback into product improvements. Communicate product strategy, performance and roadmap decisions to senior stakeholders and external audiences. Build relationships with operational and customer-facing teams to support go to market activity.\nProven product professional; data driven decisions; balance commercial, technical and customer needs; work at pace; continuous learning.\nDesirable: knowledge of location data products. Tools: Aha!, QGIS, ArcGIS, PowerBI, Co-Pilot.\nSkills: End Users, External Partners, Long Term Planning, Product Development, Product Management, Product Requirements, Product Roadmapping, User Feedback.\n",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792565",
+  "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792565",
+  "description": "CDO Strategic Execution Technical Program Manager - JPMorgan Chase, Commercial & Investment Bank Chief Data Office. Bournemouth (Chaseside). Full time. Job ID 210792565.\nStrategic Execution Project Manager: coordinate and execute projects, manage business activities, build relationships with partners, stakeholders and senior management across Business Controls, Technology, Operations and Business Management. CDO delivers high-quality, compliant data; Strategic Execution team provides project management and reporting capabilities.\nResponsibilities: develop and manage project plans (Agile and traditional); monitor progress, status updates and programme communications; lead working forums and steering forums; identify and mitigate risks, escalate; define scope with cross-functional teams; support operational and business change readiness by documenting new operating models; continuous improvement of PM processes including AI tools; data-driven performance analysis; use enterprise AI to accelerate planning and risk synthesis (integrated plans, RAID, executive-ready updates) with validation and data sensitivity; AI-assisted governance and reporting with human review.\nRequired: formal training or certification in program management; complex cross-functional technology programmes in agile environments; expert stakeholder and vendor management; technically fluent; analytical and data-driven, communicates impact with metrics; excellent communicator, advanced PowerPoint, executive-ready messaging; multiple concurrent workstreams under tight deadlines; Monday.com, Jira, Confluence, Microsoft Copilot; experience using AI in programme management with strong validation habits.\nPreferred: data management / data governance, regulatory initiatives; regulatory, compliance or data team.\n",
   "manual": true,
   "needs_description": false,
   "office_pattern": "maybe",
-  "office_note": "hybrid (days not stated)",
+  "office_note": "office pattern not stated",
   "salary_floor": 60000,
-  "ats_platform": "Workday",
+  "ats_platform": "Company site",
   "requirements": [
-   "Take ownership of multiple product lines within a portfolio, driving their success through understanding of customer needs, market opportunities and business objectives.",
-   "Desirable: knowledge of location data products.",
-   "Skills: End Users, External Partners, Long Term Planning, Product Development, Product Management, Product Requirements, Product Roadmapping, User Feedback."
+   "Monday.com, Jira, Confluence, Microsoft Copilot; experience using AI in programme management with strong validation habits."
   ],
-  "key": "ordnance survey::product manager built natural environment::southampton",
-  "job_id": "2fc537ca5a",
+  "key": "jpmorgan chase::cdo strategic execution technical program manager::bournemouth",
+  "job_id": "06ceb5ca85",
   "fit": {
    "eligibility": "PASS",
    "hard_gate_failures": [],
-   "core_fit": 75,
-   "ambition": 68,
-   "tier": "B",
-   "decision": "APPLY - STRONG",
+   "core_fit": 90,
+   "ambition": 70,
+   "tier": "A",
+   "decision": "APPLY NOW",
    "graded_by": "auto",
    "matched": [
-    "Project delivery (level 4): JD mentions roadmap",
-    "Stakeholder management (level 4): JD mentions cross-functional, senior stakeholder, stakeholder",
-    "Data and reporting (level 3): JD mentions insight, kpi"
+    "Project delivery (level 4): JD mentions agile, governance, program manag",
+    "Regulatory change (level 4): JD mentions compliance, regulat",
+    "Stakeholder management (level 4): JD mentions cross-functional, stakeholder",
+    "Data and reporting (level 3): JD mentions excel, metrics, mi",
+    "CRM and automation (level 3): JD mentions ai tool",
+    "Training and process (level 4): JD mentions training"
    ],
-   "learnable_gaps": [],
+   "learnable_gaps": [
+    "Jira / Confluence"
+   ],
    "hard_gaps": [],
    "years_required": null,
    "work_rights": "Not stated",
    "cv_variant": "project-delivery",
-   "cover_letter_angle": "Lead with project delivery; show the payments/regulated-change record."
+   "cover_letter_angle": "Lead with project delivery; say you are building Jira / Confluence."
   },
-  "priority": 134,
-  "public_sector": true,
+  "priority": 137,
+  "public_sector": false,
   "near_southampton": true,
-  "missing_fields": [],
+  "missing_fields": [
+   "salary"
+  ],
   "sources": [
    "manual (manual)"
   ],
